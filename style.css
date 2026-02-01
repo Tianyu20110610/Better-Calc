@@ -1,0 +1,32 @@
+
+button{
+    width: 70px;
+    height: 50px;
+    
+}
+
+#T3{
+    margin-left:100px;
+    margin-top: 20px;
+}
+#M3{
+    margin-left:100px;
+    
+}
+#B3{
+    margin-left:100px;
+    
+}
+#Side{
+    margin-left:100px;
+    
+} 
+
+#box{
+    border: 3px solid black;
+    width:400px;
+    height:100px;
+    margin-top: 80px;
+    margin-left: 15px;
+    text-align: right;
+}
